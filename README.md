@@ -18,10 +18,10 @@ Test chatbot responses across different user scenarios.
 Explore the practical implementation of AI chatbot technology without developing an AI model from scratch.
 
 🛠️ Technologies & Tools
-Microsoft Copilot Studio
-Generative AI
-Conversational AI
-Natural Language Processing (NLP)
-Knowledge-based AI
-Prompt Engineering
-Spotify Website — Knowledge Source
+Microsoft Copilot Studio,
+Generative AI,
+Conversational AI,
+Natural Language Processing (NLP),
+Knowledge-based AI,
+Prompt Engineering,
+Spotify Website — Knowledge Source.
